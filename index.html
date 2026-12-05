@@ -1,46 +1,146 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PiCode Development: apps &amp; tools</title>
-<meta name="description" content="All apps by PiCode Development: UtiloKit (201 free in-browser tools) and Chromecast Audio for Windows (cast all PC audio to Google Cast speakers). Free and private.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PiCode Development | Free apps and tools</title>
+<meta name="description" content="Free, private apps and tools by PiCode Development: UtiloKit (201 in-browser tools) and Chromecast Audio for Windows (cast all PC audio to Google Cast speakers). No sign-up, no tracking.">
+<meta name="author" content="Vaibhav Dewangan, PiCode Development">
 <link rel="canonical" href="https://saivaibhavv.github.io/picode-apps/">
 <link rel="icon" href="assets/picode-logo.png">
-<meta property="og:title" content="PiCode Development: apps & tools"><meta property="og:image" content="https://saivaibhavv.github.io/picode-apps/assets/picode-logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Apps by PiCode Development","itemListElement":[
-{"@type":"ListItem","position":1,"item":{"@type":"WebApplication","name":"UtiloKit","url":"https://utilokit.com","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}},
-{"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"Chromecast Audio for Windows","url":"https://saivaibhavv.github.io/Chrome-Cast-For-Windows/","operatingSystem":"Windows 10, 11 (x64, ARM64)","applicationCategory":"MultimediaApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}}]}</script>
-<style>
-:root{--bg:#050505;--card:#171717;--line:#262626;--text:#fff;--muted:#999;--yellow:#ffde59;--blue:#abcdff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif}
-a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-nav{display:flex;align-items:center;gap:12px;padding:28px 0;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:20px}nav img{width:36px;height:36px;border-radius:9px}
-h1{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(36px,6vw,64px);line-height:1.05;margin:48px 0 16px}h1 em{font-style:normal;color:var(--yellow)}
-.lead{color:var(--muted);font-size:19px;max-width:640px}
-.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;padding:40px 0 64px}
-.app{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
-.app .top{display:flex;gap:16px;align-items:center}.app img{width:60px;height:60px;border-radius:14px}
-.app h2{font-family:"Bricolage Grotesque",sans-serif;margin:0;font-size:22px}
-.tags span{font-size:12px;color:var(--blue);border:1px solid var(--line);border-radius:99px;padding:2px 9px;margin-right:6px}
-.app p{color:var(--muted);flex:1;margin:16px 0 22px}
-.btn{display:inline-block;padding:11px 18px;border-radius:12px;font-weight:600;text-decoration:none;margin-right:8px}
-.btn.primary{background:var(--yellow);color:#050505}.btn.ghost{border:1px solid var(--line)}
-.soon{border-style:dashed}footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:28px 0 56px}
-</style></head>
-<body><div class="wrap">
-<nav><img src="assets/picode-logo.png" alt="PiCode logo">PiCode</nav>
-<h1>Free apps &amp; tools, <em>built with care.</em></h1>
-<p class="lead">Everything here is free and private, with no sign-up. Like one of our apps? Try the others.</p>
-<main class="apps">
-<article class="app"><div class="top"><img src="assets/utilokit.png" alt="UtiloKit"><div><h2>UtiloKit</h2><div class="tags"><span>Web</span><span>201 tools</span><span>20+ languages</span></div></div></div>
-<p>201 free online tools that run entirely in your browser: calculators, converters, formatters, and PDF, image, SEO and finance utilities. No uploads, no accounts, no watermarks.</p>
-<div><a class="btn primary" href="https://utilokit.com">Open UtiloKit</a><a class="btn ghost" href="https://github.com/saivaibhavv/utilokit-tools">Tool list</a></div></article>
-<article class="app"><div class="top"><img src="assets/chromecast-audio.png" alt="Chromecast Audio for Windows"><div><h2>Chromecast Audio for Windows</h2><div class="tags"><span>Windows x64</span><span>ARM64</span><span>Open source</span></div></div></div>
-<p>Cast all your PC audio (Spotify, games, browsers, system sounds) to Chromecast, Google Home and Nest speakers with about 0.2 s delay. Lives in the tray.</p>
-<div><a class="btn primary" href="https://github.com/saivaibhavv/Chrome-Cast-For-Windows/releases/latest">Download</a><a class="btn ghost" href="https://saivaibhavv.github.io/Chrome-Cast-For-Windows/">Learn more</a></div></article>
-<article class="app soon"><h2>More on the way</h2><p>New apps appear here as they launch. Watch <a href="https://github.com/saivaibhavv/picode-apps">picode-apps on GitHub</a> to hear first.</p></article>
+<meta name="theme-color" content="#050505">
+<link rel="preload" href="assets/fonts/bricolage-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PiCode Development">
+<meta property="og:title" content="PiCode Development: free apps and tools">
+<meta property="og:description" content="Useful software, made with care. UtiloKit, Chromecast Audio for Windows, and more on the way.">
+<meta property="og:url" content="https://saivaibhavv.github.io/picode-apps/">
+<meta property="og:image" content="https://saivaibhavv.github.io/picode-apps/assets/picode-logo.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Organization", "@id": "https://saivaibhavv.github.io/picode-apps/#org", "name": "PiCode Development",
+      "url": "https://saivaibhavv.github.io/picode-apps/", "logo": "https://saivaibhavv.github.io/picode-apps/assets/picode-logo.png",
+      "founder": { "@type": "Person", "name": "Vaibhav Dewangan" }, "sameAs": ["https://github.com/saivaibhavv"] },
+    { "@type": "ItemList", "name": "Apps by PiCode Development", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "item": { "@type": "WebApplication", "name": "UtiloKit", "url": "https://utilokit.com",
+        "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "publisher": { "@id": "https://saivaibhavv.github.io/picode-apps/#org" } } },
+      { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "Chromecast Audio for Windows",
+        "url": "https://saivaibhavv.github.io/Chrome-Cast-For-Windows/", "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Windows 10, Windows 11 (x64, ARM64)",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "publisher": { "@id": "https://saivaibhavv.github.io/picode-apps/#org" } } }
+    ] }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="#" aria-label="PiCode home"><img src="assets/picode-logo.png" alt="" width="30" height="30">PiCode</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="keep" href="#apps">Apps</a>
+      <a href="#values">Approach</a>
+      <a href="https://github.com/saivaibhavv">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <img class="bolt reveal" src="assets/picode-logo.png" alt="" width="86" height="86">
+      <span class="tag reveal d1"><b>2 apps</b> live &middot; more in the works</span>
+      <h1 class="reveal d1">Useful software, <em>made with care.</em></h1>
+      <p class="lead reveal d2">Free apps and tools from PiCode Development. No sign-ups, no tracking, nothing you don't need. If you like one, you'll probably like the rest.</p>
+      <div class="hero-actions reveal d3">
+        <a class="btn btn-yellow" href="#apps">Explore the apps<svg class="i"><use href="assets/icons.svg#arrow-right"/></svg></a>
+        <a class="btn btn-line" href="https://github.com/saivaibhavv"><svg class="i"><use href="assets/icons.svg#github-logo"/></svg>Follow on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>UtiloKit</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Chromecast Audio</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Free forever</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Private by default</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>No sign-up</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>UtiloKit</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Chromecast Audio</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Free forever</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Private by default</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>No sign-up</span>
+    </div>
+  </div>
+
+  <section id="apps">
+    <div class="container">
+      <div class="head">
+        <div class="reveal"><span class="kicker">The collection</span><h2>Our apps</h2></div>
+        <div class="chips reveal d1" role="group" aria-label="Filter apps">
+          <button class="chip" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="web" aria-pressed="false">Web</button>
+          <button class="chip" data-filter="windows" aria-pressed="false">Windows</button>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="app reveal" data-platform="web">
+          <div class="app-top"><img class="app-icon" src="assets/utilokit.png" alt="UtiloKit icon" width="64" height="64">
+            <div><h3>UtiloKit</h3><div class="meta"><span>Web</span><span>201 tools</span><span>20+ languages</span></div></div></div>
+          <p>Free online tools that run entirely in your browser: calculators, converters, JSON and code formatters, and PDF, image, SEO and finance utilities. No uploads, no accounts, no watermarks.</p>
+          <div class="app-links">
+            <a class="btn btn-yellow" href="https://utilokit.com">Open UtiloKit<svg class="i arrow"><use href="assets/icons.svg#arrow-up-right"/></svg></a>
+            <a class="btn btn-line" href="https://github.com/saivaibhavv/utilokit-tools">Tool directory</a>
+          </div>
+        </article>
+        <article class="app reveal d1" data-platform="windows">
+          <div class="app-top"><img class="app-icon" src="assets/chromecast-audio.png" alt="Chromecast Audio for Windows icon" width="64" height="64">
+            <div><h3>Chromecast Audio</h3><div class="meta"><span>Windows</span><span>x64 + ARM64</span><span>Open source</span></div></div></div>
+          <p>Play everything on your Windows PC (Spotify, games, browsers, system sounds) through Chromecast, Google Home and Nest speakers, about 0.2 seconds behind the PC.</p>
+          <div class="app-links">
+            <a class="btn btn-yellow" href="https://github.com/saivaibhavv/Chrome-Cast-For-Windows/releases/latest"><svg class="i"><use href="assets/icons.svg#windows-logo"/></svg>Download</a>
+            <a class="btn btn-line" href="https://saivaibhavv.github.io/Chrome-Cast-For-Windows/">Learn more<svg class="i arrow"><use href="assets/icons.svg#arrow-up-right"/></svg></a>
+          </div>
+        </article>
+        <article class="app soon reveal d2">
+          <div class="ico"><svg class="i"><use href="assets/icons.svg#rocket-launch"/></svg></div>
+          <h3>Next app, in the works</h3>
+          <p>New releases land here first. Follow us on GitHub to hear when they ship.</p>
+          <div class="app-links"><a class="btn btn-line" href="https://github.com/saivaibhavv"><svg class="i"><use href="assets/icons.svg#github-logo"/></svg>Follow</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="values">
+    <div class="container">
+      <div class="head"><div class="reveal"><span class="kicker">Approach</span><h2>How we build</h2></div></div>
+      <div class="values">
+        <div class="value reveal"><svg class="i"><use href="assets/icons.svg#hand-heart"/></svg><h3>Free, for real</h3><p>No trials, paywalls or feature locks. Useful tools should be easy to reach.</p></div>
+        <div class="value reveal d1"><svg class="i"><use href="assets/icons.svg#lock-key"/></svg><h3>Private by default</h3><p>Your data stays on your device. No accounts and no tracking of what you do.</p></div>
+        <div class="value reveal d2"><svg class="i"><use href="assets/icons.svg#gauge"/></svg><h3>Fast and focused</h3><p>Small, quick software that does one job well and then gets out of the way.</p></div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>© 2026 PiCode Development · Vaibhav Dewangan · <a href="apps.json">apps.json</a><br>Chromecast, Google Cast, Google Home and Nest are trademarks of Google LLC; Chromecast Audio for Windows is independent and not affiliated with Google.</footer>
-</div></body></html>
+
+<footer>
+  <div class="container foot">
+    <span>&copy; <span data-year>2026</span> PiCode Development &middot; Vaibhav Dewangan</span>
+    <nav aria-label="Footer">
+      <a href="https://utilokit.com">UtiloKit</a>
+      <a href="https://saivaibhavv.github.io/Chrome-Cast-For-Windows/">Chromecast Audio</a>
+      <a href="https://github.com/saivaibhavv">GitHub</a>
+      <a href="apps.json">apps.json</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
