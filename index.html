@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PiCode Development | Free apps and tools</title>
-<meta name="description" content="Free, private apps and tools by PiCode Development: UtiloKit (201 in-browser tools) and Chromecast Audio for Windows (cast all PC audio to Google Cast speakers). No sign-up, no tracking.">
+<meta name="description" content="Free, private apps and tools by PiCode Development: UtiloKit (201 in-browser tools) Chromecast Audio for Windows (cast all PC audio to Google Cast speakers) and Orbstow (your Telegram account as a drive in Windows). No sign-up, no tracking.">
 <meta name="author" content="Vaibhav Dewangan, PiCode Development">
 <link rel="canonical" href="https://saivaibhavv.github.io/picode-apps/">
 <link rel="icon" href="assets/picode-logo.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PiCode Development">
 <meta property="og:title" content="PiCode Development: free apps and tools">
-<meta property="og:description" content="Useful software, made with care. UtiloKit, Chromecast Audio for Windows, and more on the way.">
+<meta property="og:description" content="Useful software, made with care. UtiloKit, Chromecast Audio for Windows, Orbstow, and more on the way.">
 <meta property="og:url" content="https://saivaibhavv.github.io/picode-apps/">
 <meta property="og:image" content="https://saivaibhavv.github.io/picode-apps/assets/picode-logo.png">
 <meta name="twitter:card" content="summary">
@@ -31,6 +31,10 @@
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "publisher": { "@id": "https://saivaibhavv.github.io/picode-apps/#org" } } },
       { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "Chromecast Audio for Windows",
         "url": "https://saivaibhavv.github.io/Chrome-Cast-For-Windows/", "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Windows 10, Windows 11 (x64, ARM64)",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "publisher": { "@id": "https://saivaibhavv.github.io/picode-apps/#org" } } },
+      { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "Orbstow",
+        "url": "https://saivaibhavv.github.io/Orbstow/", "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Windows 10, Windows 11 (x64, ARM64)",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "publisher": { "@id": "https://saivaibhavv.github.io/picode-apps/#org" } } }
     ] }
@@ -54,7 +58,7 @@
   <section class="hero">
     <div class="container hero-inner">
       <img class="bolt reveal" src="assets/picode-logo.png" alt="" width="86" height="86">
-      <span class="tag reveal d1"><b>2 apps</b> live &middot; more in the works</span>
+      <span class="tag reveal d1"><b>3 apps</b> live &middot; more in the works</span>
       <h1 class="reveal d1">Useful software, <em>made with care.</em></h1>
       <p class="lead reveal d2">Free apps and tools from PiCode Development. No sign-ups, no tracking, nothing you don't need. If you like one, you'll probably like the rest.</p>
       <div class="hero-actions reveal d3">
@@ -68,11 +72,13 @@
     <div class="track">
       <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>UtiloKit</span>
       <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Chromecast Audio</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Orbstow</span>
       <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Free forever</span>
       <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Private by default</span>
       <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>No sign-up</span>
       <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>UtiloKit</span>
       <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Chromecast Audio</span>
+      <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Orbstow</span>
       <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Free forever</span>
       <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>Private by default</span>
       <span><svg class="i"><use href="assets/icons.svg#lightning"/></svg>No sign-up</span>
@@ -108,7 +114,16 @@
             <a class="btn btn-line" href="https://saivaibhavv.github.io/Chrome-Cast-For-Windows/">Learn more<svg class="i arrow"><use href="assets/icons.svg#arrow-up-right"/></svg></a>
           </div>
         </article>
-        <article class="app soon reveal d2">
+        <article class="app reveal d2" data-platform="windows">
+          <div class="app-top"><img class="app-icon" src="assets/orbstow.png" alt="Orbstow icon" width="64" height="64">
+            <div><h3>Orbstow</h3><div class="meta"><span>Windows</span><span>x64 + ARM64</span><span>Open source</span></div></div></div>
+          <p>Use your own Telegram account as a drive in Windows. Save, open and move files in any program; they are kept in private channels only you can see. Unofficial, uses the Telegram API.</p>
+          <div class="app-links">
+            <a class="btn btn-yellow" href="https://github.com/saivaibhavv/Orbstow/releases/latest"><svg class="i"><use href="assets/icons.svg#windows-logo"/></svg>Download</a>
+            <a class="btn btn-line" href="https://saivaibhavv.github.io/Orbstow/">Learn more<svg class="i arrow"><use href="assets/icons.svg#arrow-up-right"/></svg></a>
+          </div>
+        </article>
+        <article class="app soon reveal d1">
           <div class="ico"><svg class="i"><use href="assets/icons.svg#rocket-launch"/></svg></div>
           <h3>Next app, in the works</h3>
           <p>New releases land here first. Follow us on GitHub to hear when they ship.</p>
@@ -123,7 +138,7 @@
       <div class="head"><div class="reveal"><span class="kicker">Approach</span><h2>How we build</h2></div></div>
       <div class="values">
         <div class="value reveal"><svg class="i"><use href="assets/icons.svg#hand-heart"/></svg><h3>Free, for real</h3><p>No trials, paywalls or feature locks. Useful tools should be easy to reach.</p></div>
-        <div class="value reveal d1"><svg class="i"><use href="assets/icons.svg#lock-key"/></svg><h3>Private by default</h3><p>Your data stays on your device. No accounts and no tracking of what you do.</p></div>
+        <div class="value reveal d1"><svg class="i"><use href="assets/icons.svg#lock-key"/></svg><h3>Private by default</h3><p>Your data stays yours. No account with us and no tracking of what you do.</p></div>
         <div class="value reveal d2"><svg class="i"><use href="assets/icons.svg#gauge"/></svg><h3>Fast and focused</h3><p>Small, quick software that does one job well and then gets out of the way.</p></div>
       </div>
     </div>
@@ -136,6 +151,7 @@
     <nav aria-label="Footer">
       <a href="https://utilokit.com">UtiloKit</a>
       <a href="https://saivaibhavv.github.io/Chrome-Cast-For-Windows/">Chromecast Audio</a>
+      <a href="https://saivaibhavv.github.io/Orbstow/">Orbstow</a>
       <a href="https://github.com/saivaibhavv">GitHub</a>
       <a href="apps.json">apps.json</a>
     </nav>
