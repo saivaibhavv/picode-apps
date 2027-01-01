@@ -7,6 +7,9 @@
      "platforms": ["Web"], "url": "https://utilokit.com", "source": "https://github.com/saivaibhavv/utilokit-tools", "icon": "assets/utilokit.png"},
     {"id": "chromecast-audio", "name": "Chromecast Audio for Windows", "tagline": "Cast all your PC audio to Google Cast speakers",
      "platforms": ["Windows x64", "Windows ARM64"], "url": "https://saivaibhavv.github.io/Chrome-Cast-For-Windows/",
-     "download": "https://github.com/saivaibhavv/Chrome-Cast-For-Windows/releases/latest", "icon": "assets/chromecast-audio.png"}
+     "download": "https://github.com/saivaibhavv/Chrome-Cast-For-Windows/releases/latest", "icon": "assets/chromecast-audio.png"},
+    {"id": "orbstow", "name": "Orbstow", "tagline": "Your Telegram account as a drive in Windows",
+     "platforms": ["Windows x64", "Windows ARM64"], "url": "https://saivaibhavv.github.io/Orbstow/", "source": "https://github.com/saivaibhavv/Orbstow",
+     "download": "https://github.com/saivaibhavv/Orbstow/releases/latest", "icon": "assets/orbstow.png"}
   ]
 }
